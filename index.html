@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الطقس</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>  <h1>تطبيق الطقس</h1>  </header>
+
+    <main class="container">
+
+        <div class="search-row">
+            <input type="text" id="cityInput" placeholder="اكتب اسم المدينة (مثلاً: London أو Gaza أو Tokyo)..." autocomplete="off">
+            <button id="searchBtn">بحث</button>
+        </div>
+
+        <div class="error-message" id="errorMessage" role="alert"></div>
+
+        <div class="loading" id="loading">
+            <span class="spinner"></span>
+            <span>جارٍ جلب بيانات الطقس...</span>
+        </div>
+
+        <section class="weather-card" id="weatherCard">
+            <h2 class="city-name" id="cityName"></h2>
+
+            <div class="main-row">
+                <img class="weather-icon" id="weatherIcon" src="" alt="">
+                <div>
+                    <div class="temp-row">
+                        <span class="temperature" id="temperature">--</span><span class="unit">°C</span>
+                    </div>
+                    <div class="description" id="description"></div>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-box">
+                    <div class="detail-label">المحسوسة</div>
+                    <div class="detail-value" id="feelsLike">--</div>
+                </div>
+                <div class="detail-box">
+                    <div class="detail-label">الرطوبة</div>
+                    <div class="detail-value" id="humidity">--</div>
+                </div>
+                <div class="detail-box">
+                    <div class="detail-label">الرياح</div>
+                    <div class="detail-value" id="windSpeed">--</div>
+                </div>
+                <div class="detail-box">
+                    <div class="detail-label">الضغط</div>
+                    <div class="detail-value" id="pressure">--</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section" id="forecastSection">
+            <h3>توقعات الأيام الخمسة</h3>
+            <div class="forecast-row" id="forecastRow"></div>
+        </section>
+
+        <section class="recent-section" id="recentSection">
+            <h3>عمليات البحث الأخيرة</h3>
+            <div class="recent-list" id="recentList"></div>
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
